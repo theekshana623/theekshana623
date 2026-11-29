@@ -59,6 +59,27 @@ Research.
 
   </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+**[🧪 GPU Container Escape & Linux Privesc Lab](https://github.com/theekshana623/gpu-container-escape-lab)**
+
+Hands-on offensive lab: intentionally-vulnerable container-escape & Linux
+privilege-escalation targets with working exploits (C/Python/Bash), modeling the
+**NVIDIA Container Toolkit / CDI runtime-hook** attack surface (CVE-2024-0132 class).
+Root-cause analysis + mitigations · **8/8 automated tests**.
+
+  </td>
+    <td width="50%" valign="top">
+
+**🎯 Why it maps to NVIDIA data-center security**
+
+Multi-tenant GPU clusters enforce the container↔host↔GPU boundary with Linux
+namespaces, capabilities, and a privileged runtime hook. This lab drills exactly
+those boundaries — the highest-value surface for GPU-infra offensive security.
+
+  </td>
+  </tr>
 </table>
 
 ---
